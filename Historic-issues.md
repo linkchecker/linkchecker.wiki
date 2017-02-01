@@ -1,5 +1,7 @@
 This is a list of open issues carried over from [the original linkchecker issues page](https://github.com/wummel/linkchecker/issues). Please move to the relevant subsections as each issue is closed.
 
+## Open
+
 - [ ] [Fix setup.py](https://github.com/wummel/linkchecker/pull/707)
 - [ ] [Skip only those tests that are actually failing tests in Travis](https://github.com/wummel/linkchecker/pull/706)
 - [ ] [build is failing according to readme](https://github.com/wummel/linkchecker/issues/705)
@@ -162,3 +164,9 @@ This is a list of open issues carried over from [the original linkchecker issues
 - [ ] [admin account url can't be searchable for bad/broken link.](https://github.com/wummel/linkchecker/issues/396)
 - [ ] [Results from previous tests get included after some runs](https://github.com/wummel/linkchecker/issues/381)
 - [ ] [Does not authenticate against IS aproxy](https://github.com/wummel/linkchecker/issues/293)
+
+## Resolved
+
+## Won't fix
+
+## Closed
