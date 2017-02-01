@@ -1,5 +1,7 @@
 This is a list of open issues carried over from [the original linkchecker issues page](https://github.com/wummel/linkchecker/issues). Please check issues only once a corresponding issue, or commit, or PR, fixing the issue has been created here. Add a comment in the original issue linking to the corresponding issue, commit or PR as well.
 
+[This list was generated following the method suggested on https://gist.github.com/maltefiala/945d9d9de113edf88f16]
+
 - [ ] [Fix setup.py](https://github.com/wummel/linkchecker/pull/707)
 - [ ] [Skip only those tests that are actually failing tests in Travis](https://github.com/wummel/linkchecker/pull/706)
 - [ ] [build is failing according to readme](https://github.com/wummel/linkchecker/issues/705)
