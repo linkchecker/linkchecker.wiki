@@ -41,7 +41,7 @@ This is a list of open issues carried over from [the original linkchecker issues
 - [ ] [UserLogin HTTP Method is get](https://github.com/wummel/linkchecker/issues/660)
 - [ ] [Strange failure on redirect URL that doesn't redirect](https://github.com/wummel/linkchecker/issues/659)
 - [ ] [Unable to install with pip on Windows (wheels?)](https://github.com/wummel/linkchecker/issues/658)
-- [ ] [Fix semver version check for requests](https://github.com/wummel/linkchecker/pull/657)
+- [x] [Fix semver version check for requests](https://github.com/wummel/linkchecker/pull/657)
 - [ ] [LinkChecker internal error](https://github.com/wummel/linkchecker/issues/653)
 - [ ] ['module' object has no attribute 'warning'](https://github.com/wummel/linkchecker/issues/652)
 - [ ] [Missing "Accept:" header gets LinkChecker blocked](https://github.com/wummel/linkchecker/issues/651)
