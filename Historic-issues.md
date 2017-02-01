@@ -1,8 +1,8 @@
 This is a list of open issues carried over from [the original linkchecker issues page](https://github.com/wummel/linkchecker/issues). Please move to the relevant subsections as each issue is closed.
 
-[ ] [Fix setup.py](https://github.com/wummel/linkchecker/pull/707)
-[ ] [Skip only those tests that are actually failing tests in Travis](https://github.com/wummel/linkchecker/pull/706)
-[ ] [build is failing according to readme](https://github.com/wummel/linkchecker/issues/705)
+- [ ] [Fix setup.py](https://github.com/wummel/linkchecker/pull/707)
+- [ ] [Skip only those tests that are actually failing tests in Travis](https://github.com/wummel/linkchecker/pull/706)
+- [ ] [build is failing according to readme](https://github.com/wummel/linkchecker/issues/705)
 [ ] [Add Python 3 support](https://github.com/wummel/linkchecker/pull/704)
 [ ] [LinkChecker internal error](https://github.com/wummel/linkchecker/issues/702)
 [ ] [Found an internal error in LinkChecker](https://github.com/wummel/linkchecker/issues/701)
