@@ -162,3 +162,5 @@ This is a list of open issues carried over from [the original linkchecker issues
 - [ ] [admin account url can't be searchable for bad/broken link.](https://github.com/wummel/linkchecker/issues/396)
 - [ ] [Results from previous tests get included after some runs](https://github.com/wummel/linkchecker/issues/381)
 - [ ] [Does not authenticate against IS aproxy](https://github.com/wummel/linkchecker/issues/293)
+
+This list was created by @seamang on [2017-02-01 06:40EST](https://github.com/linkcheck/linkchecker/issues/2#issuecomment-276636982) and may need to be refreshed if new issues get added in the original project.
