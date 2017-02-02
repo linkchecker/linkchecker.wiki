@@ -1,4 +1,4 @@
-This is a list of open issues carried over from [the original linkchecker issues page](https://github.com/wummel/linkchecker/issues). Please check issues only once a corresponding issue, or commit, or PR, fixing the issue has been created here. Add a comment in the original issue linking to the corresponding issue, commit or PR as well.
+/This is a list of open issues carried over from [the original linkchecker issues page](https://github.com/wummel/linkchecker/issues). Please check issues only once a corresponding issue, or commit, or PR, fixing the issue has been created here. Add a comment in the original issue linking to the corresponding issue, commit or PR as well.
 
 [This list was generated following the method suggested on https://gist.github.com/maltefiala/945d9d9de113edf88f16]
 
@@ -141,7 +141,7 @@ This is a list of open issues carried over from [the original linkchecker issues
 - [ ] [linkchecker-gui: The last "to be checked" have Timeout](https://github.com/wummel/linkchecker/issues/535)
 - [ ] [Linkchecker-gui: Unable to add multiple links as internal links](https://github.com/wummel/linkchecker/issues/534)
 - [ ] [Getting HTTP 400 Bad Request](https://github.com/wummel/linkchecker/issues/533)
-- [ ] [Error on url like this: itms-services://?action=download-manifest&url=http://example.com](https://github.com/wummel/linkchecker/issues/532)
+- [x] [Error on url like this: itms-services://?action=download-manifest&url=http://example.com](https://github.com/wummel/linkchecker/issues/532)
 - [ ] [Filtering Query Strings / Session IDs?](https://github.com/wummel/linkchecker/issues/518)
 - [ ] [Anchor Link Checking Only Checks One Link Per Thread](https://github.com/wummel/linkchecker/issues/513)
 - [ ] [Recursing into URL that contains a querystring referring back to checked site](https://github.com/wummel/linkchecker/issues/509)
