@@ -140,7 +140,7 @@
 - [ ] [layered problems in proxy handling](https://github.com/wummel/linkchecker/issues/536)
 - [ ] [linkchecker-gui: The last "to be checked" have Timeout](https://github.com/wummel/linkchecker/issues/535)
 - [ ] [Linkchecker-gui: Unable to add multiple links as internal links](https://github.com/wummel/linkchecker/issues/534)
-- [ ] [Getting HTTP 400 Bad Request](https://github.com/wummel/linkchecker/issues/533)
+- [x] [Getting HTTP 400 Bad Request](https://github.com/wummel/linkchecker/issues/533)
 - [x] [Error on url like this: itms-services://?action=download-manifest&url=http://example.com](https://github.com/wummel/linkchecker/issues/532)
 - [ ] [Filtering Query Strings / Session IDs?](https://github.com/wummel/linkchecker/issues/518)
 - [ ] [Anchor Link Checking Only Checks One Link Per Thread](https://github.com/wummel/linkchecker/issues/513)
