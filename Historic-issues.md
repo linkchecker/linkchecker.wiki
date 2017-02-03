@@ -14,7 +14,7 @@
 - [ ] [Icon for Windows executable is incorrect](https://github.com/wummel/linkchecker/issues/696)
 - [ ] [The Icon in the .desktop Launcher has a broken link](https://github.com/wummel/linkchecker/issues/695)
 - [X] [fix Travis tests (#681)](https://github.com/wummel/linkchecker/pull/694) (PR 694)
-- [ ] [make failures](https://github.com/wummel/linkchecker/issues/693)- 
+- [x] [make failures](https://github.com/wummel/linkchecker/issues/693)- 
 - [ ] [Mac OSX Setup is Outdated](https://github.com/wummel/linkchecker/issues/691)
 - [ ] [How to resolve Fehler: SSLError: [Errno 1] _ssl.c:510: error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure](https://github.com/wummel/linkchecker/issues/689)
 - [ ] [Filter Urls with specified terms](https://github.com/wummel/linkchecker/issues/688)
