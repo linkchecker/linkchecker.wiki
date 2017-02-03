@@ -104,7 +104,7 @@
 - [ ] [Please give us `--anchors` back](https://github.com/wummel/linkchecker/issues/585) (feature request)
 - [ ] [login screen with additional field](https://github.com/wummel/linkchecker/issues/583)
 - [ ] [py2app module could not be imported.](https://github.com/wummel/linkchecker/issues/582)
-- [ ] [loadproject() takes exactly 2 arguments(4) given](https://github.com/wummel/linkchecker/issues/581) (bug in linkchecker_gui)
+- [x] [loadproject() takes exactly 2 arguments(4) given](https://github.com/wummel/linkchecker/issues/581) (bug in linkchecker_gui)
 - [ ] [Add a logging option of xUnit syntax](https://github.com/wummel/linkchecker/issues/580)
 - [ ] [Stability issues (started Crashing)](https://github.com/wummel/linkchecker/issues/579)
 - [ ] [Option for recheck only one page](https://github.com/wummel/linkchecker/issues/578)
