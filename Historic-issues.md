@@ -117,7 +117,7 @@
 - [ ] [Infinite loop](https://github.com/wummel/linkchecker/issues/570)
 - [ ] [error: can't copy 's': doesn't exist or not a regular file with setup.py install --home on Debian testing](https://github.com/wummel/linkchecker/issues/568)
 - [ ] [Added plugin for finding links in content using Regular expression](https://github.com/wummel/linkchecker/pull/567) (PR 567)
-- [ ] [ImportError: cannot import name get_subj_alt_name](https://github.com/wummel/linkchecker/issues/566)
+- [x] [ImportError: cannot import name get_subj_alt_name](https://github.com/wummel/linkchecker/issues/566) (fixed in github)
 - [ ] [bug report](https://github.com/wummel/linkchecker/issues/565)
 - [ ] [SSL EV not working?](https://github.com/wummel/linkchecker/issues/564)
 - [ ] [Feature Request - log redirects to assist in correcting old urls](https://github.com/wummel/linkchecker/issues/562) (feature request)
