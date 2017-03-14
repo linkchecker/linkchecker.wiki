@@ -150,7 +150,7 @@
 - [ ] [Not working when the login url isdifferent to the linkchecking url oath](https://github.com/wummel/linkchecker/issues/505)
 - [ ] [Option to check external links not available for GUI](https://github.com/wummel/linkchecker/issues/494)
 - [ ] [Broken relative links not found locally](https://github.com/wummel/linkchecker/issues/491)
-- [ ] [Error on running linkchecker | ImportError: No module named linkcheck ](https://github.com/wummel/linkchecker/issues/490)
+- [x] [Error on running linkchecker | ImportError: No module named linkcheck ](https://github.com/wummel/linkchecker/issues/490) (worksforme - wummel)
 - [ ] [Errno 10061](https://github.com/wummel/linkchecker/issues/487)
 - [ ] [Support f\xfcr Digest Authentication](https://github.com/wummel/linkchecker/issues/483)
 - [ ] [not able to see url and result in version 9.0](https://github.com/wummel/linkchecker/issues/470)
