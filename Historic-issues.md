@@ -32,7 +32,7 @@
 - [ ] [UnboundLocalError: local variable 'pat' referenced before assignment](https://github.com/wummel/linkchecker/issues/674)
 - [ ] [Password Protected Sites](https://github.com/wummel/linkchecker/issues/673)
 - [ ] [No support for Brotli Compression?](https://github.com/wummel/linkchecker/issues/672)
-- [ ] [Python 3 SyntaxError from long literal 0x950412deL in po/msgfmt.py](https://github.com/wummel/linkchecker/issues/671)
+- [x] [Python 3 SyntaxError from long literal 0x950412deL in po/msgfmt.py](https://github.com/wummel/linkchecker/issues/671) (in progress: PR 40)
 - [ ] [Improve Build Status image](https://github.com/wummel/linkchecker/pull/669) (PR 669)
 - [ ] [A problem with special characters in URL](https://github.com/wummel/linkchecker/issues/668)
 - [x] [Root error](https://github.com/wummel/linkchecker/issues/667) (user error)
