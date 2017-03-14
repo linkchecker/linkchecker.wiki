@@ -109,7 +109,7 @@
 - [ ] [Stability issues (started Crashing)](https://github.com/wummel/linkchecker/issues/579)
 - [ ] [Option for recheck only one page](https://github.com/wummel/linkchecker/issues/578)
 - [ ] [erroneous leading/trailing space errors on Windows 7](https://github.com/wummel/linkchecker/issues/577)
-- [ ] [Does anyone get this after make app?](https://github.com/wummel/linkchecker/issues/576)
+- [x] [Does anyone get this after make app?](https://github.com/wummel/linkchecker/issues/576) (library problem, not linkchecker)
 - [ ] [Warnings for URLs Not Working.](https://github.com/wummel/linkchecker/issues/574)
 - [ ] [Instructions for using with Travis CI / GitHub pages](https://github.com/wummel/linkchecker/issues/573)
 - [ ] [ ********** Oops, I did it again. *************](https://github.com/wummel/linkchecker/issues/572)
