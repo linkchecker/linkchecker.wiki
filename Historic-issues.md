@@ -50,7 +50,7 @@
 - [x] [Linkchecker does not work with requests 2.10.0 (fails with This program requires Python requests 2.2.0 or later.)](https://github.com/wummel/linkchecker/issues/649) (fixed)
 - [ ] [How to use plugins ?](https://github.com/wummel/linkchecker/issues/648) (documentation)
 - [ ] [Robots.txt ignored in https](https://github.com/wummel/linkchecker/issues/647)
-- [ ] [unknown error](https://github.com/wummel/linkchecker/issues/646)
+- [x] [unknown error](https://github.com/wummel/linkchecker/issues/646) (fixed)
 - [ ] [linkchecker breaks when checking this URL: https://entropia.de/Benutzer%3A%24dude](https://github.com/wummel/linkchecker/issues/645)
 - [ ] [Shore up HtmlSyntaxCheck](https://github.com/wummel/linkchecker/pull/644)
 - [ ] [--help includes link to python docs that results in 404](https://github.com/wummel/linkchecker/pull/643) (PR 643)
