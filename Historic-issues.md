@@ -67,7 +67,7 @@
 - [ ] [I'm getting the same ssl certification error ](https://github.com/wummel/linkchecker/issues/631)
 - [ ] [HTML parser doesn't handle downlevel-revealed conditional comments](https://github.com/wummel/linkchecker/issues/630)
 - [ ] [Linkchecker tells me to report this](https://github.com/wummel/linkchecker/issues/629)
-- [ ] [LinkChecker is not working](https://github.com/wummel/linkchecker/issues/628)
+- [x] [LinkChecker is not working](https://github.com/wummel/linkchecker/issues/628) (user problem with proxy)
 - [ ] [Crash when cookiefile= enabled](https://github.com/wummel/linkchecker/issues/627)
 - [ ] [Opening bug report as requested](https://github.com/wummel/linkchecker/issues/626)
 - [ ] [Where is the .dmg?](https://github.com/wummel/linkchecker/issues/625)
