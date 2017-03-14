@@ -18,7 +18,7 @@
 - [ ] [Mac OSX Setup is Outdated](https://github.com/wummel/linkchecker/issues/691)
 - [ ] [How to resolve Fehler: SSLError: [Errno 1] _ssl.c:510: error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure](https://github.com/wummel/linkchecker/issues/689)
 - [ ] [Filter Urls with specified terms](https://github.com/wummel/linkchecker/issues/688)
-- [ ] [Fix cache: Don't check one url multiple times](https://github.com/wummel/linkchecker/pull/687) (PR 687)
+- [X] [Fix cache: Don't check one url multiple times](https://github.com/wummel/linkchecker/pull/687) (PR 687) (fixed - PR39)
 - [ ] [Possible to return all instances of a particular link?](https://github.com/wummel/linkchecker/issues/685)
 - [ ] [fix for issue #683](https://github.com/wummel/linkchecker/pull/684) (PR 684)
 - [ ] [setup.py references nonexistent help files](https://github.com/wummel/linkchecker/issues/683) (PR 684)
