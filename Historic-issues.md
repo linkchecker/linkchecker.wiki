@@ -97,7 +97,7 @@
 - [ ] [Filter only 404 error?](https://github.com/wummel/linkchecker/issues/592) (feature request)
 - [ ] [HTTPS warning](https://github.com/wummel/linkchecker/issues/591)
 - [ ] [prevent double-check](https://github.com/wummel/linkchecker/issues/590)
-- [ ] [links / urls checked twice or more](https://github.com/wummel/linkchecker/issues/589)
+- [x] [links / urls checked twice or more](https://github.com/wummel/linkchecker/issues/589) (fixed - PR 39)
 - [ ] ["Short" logging for "data:" urls](https://github.com/wummel/linkchecker/issues/588) (feature request)
 - [x] [Installation on Enterprise Linux failure](https://github.com/wummel/linkchecker/issues/587) (answered)
 - [x] [Can we spread out the testing time period to reduce the load on the site?](https://github.com/wummel/linkchecker/issues/586) (answered)
